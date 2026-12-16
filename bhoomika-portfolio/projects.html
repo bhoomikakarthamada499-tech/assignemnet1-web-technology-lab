@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Bhoomika Karthamada</title>
+<meta name="description" content="Resume and bio-data of Bhoomika Karthamada, Computer Science undergraduate and full-stack / AI developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="projects">
+<header class="site-header">
+  <a class="brand" href="index.html">Bhoomika K.</a>
+  <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+  <nav><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="projects.html" class=active aria-current=page>Projects</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  <button class="theme-toggle" aria-label="Switch light or dark theme">Dark</button>
+</header>
+<main>
+
+<section class="wrap">
+  <div class="page-head"><h1>Projects</h1></div>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button class="filter active" data-f="all">All</button>
+    <button class="filter" data-f="ai">AI / ML</button>
+    <button class="filter" data-f="web">Web</button>
+  </div>
+  <div class="grid3" id="projectGrid"><article class="card" data-cat="ai"><p class="tag">AI / ML</p><h3>Spectrum Care</h3><p class="meta">Autism prediction platform</p><p>Real-time ASD likelihood scores with confidence ratings, clinical recommendations and downloadable PDF reports for healthcare providers.</p><p class="stack">React.js, Flask, PostgreSQL, AI/ML</p></article><article class="card" data-cat="ai"><p class="tag">AI / ML</p><h3>Intelligent Document Q&amp;A</h3><p class="meta">RAG application</p><p>Upload PDF, DOCX or TXT files and get answers grounded in the source, with highlighted sources and confidence indicators.</p><p class="stack">Python, LangChain, FAISS, Flask</p></article><article class="card" data-cat="ai"><p class="tag">AI / ML</p><h3>Text-to-SQL App</h3><p class="meta">Ask a database in English</p><p>An LLM writes and runs the SQL for you, with validation and error handling for malformed queries.</p><p class="stack">Python, LangChain, Streamlit, OpenAI</p></article><article class="card" data-cat="ai"><p class="tag">AI / ML</p><h3>AI Slop Detector</h3><p class="meta">Content quality checker</p><p>Scrapes a URL and scores how much of the text looks like low-quality AI filler, listing flagged phrases.</p><p class="stack">Python, Flask, Transformers, Web scraping</p></article><article class="card" data-cat="web"><p class="tag">Web</p><h3>Amazon UI Clone</h3><p class="meta">Responsive e-commerce interface</p><p>Pixel-accurate navigation, product grid and footer that adapt from 320px to 1440px wide.</p><p class="stack">HTML, CSS, JavaScript</p></article></div>
+  <p class="muted">Showing <span id="shown">5</span> projects.</p>
+</section>
+</main>
+<footer class="site-footer">
+  <p>&copy; <span id="year">2026</span> Bhoomika Karthamada. Built with HTML, CSS, JavaScript and jQuery.</p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

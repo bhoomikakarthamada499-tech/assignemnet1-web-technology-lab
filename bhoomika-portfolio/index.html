@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Bhoomika Karthamada</title>
+<meta name="description" content="Resume and bio-data of Bhoomika Karthamada, Computer Science undergraduate and full-stack / AI developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+<header class="site-header">
+  <a class="brand" href="index.html">Bhoomika K.</a>
+  <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+  <nav><ul class="nav-list"><li><a href="index.html" class=active aria-current=page>Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  <button class="theme-toggle" aria-label="Switch light or dark theme">Dark</button>
+</header>
+<main>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="hello">Hi, I'm</p>
+    <h1>Bhoomika Karthamada</h1>
+    <p class="role">I build <span id="typed" class="typed"></span><span class="cursor">|</span></p>
+    <p class="lead">Computer Science undergraduate at Bangalore Institute of Technology. I make full-stack web apps and AI tools that read documents, answer questions and help people in health technology.</p>
+    <div class="btn-row">
+      <a class="btn primary" href="resume.html">View resume</a>
+      <a class="btn" href="biodata.html">Read bio-data</a>
+      <a class="btn ghost" href="assets/Bhoomika_Karthamada_Resume.pdf" download>Download PDF</a>
+    </div>
+  </div>
+  <aside class="ask" aria-labelledby="ask-title">
+    <h2 id="ask-title">Ask my resume</h2>
+    <p class="muted">Pick a question to get a quick answer.</p>
+    <div class="chips">
+      <button class="chip" data-q="edu">Where do you study?</button>
+      <button class="chip" data-q="skills">What do you code in?</button>
+      <button class="chip" data-q="rag">What is your RAG project?</button>
+      <button class="chip" data-q="health">Any health tech work?</button>
+      <button class="chip" data-q="lang">Which languages do you speak?</button>
+    </div>
+    <div id="answer" class="answer" aria-live="polite">Answers appear here.</div>
+  </aside>
+</section>
+
+<section class="band">
+  <div class="stats">
+    <div><strong class="count" data-to="5">0</strong><span>projects built in 2025</span></div>
+    <div><strong class="count" data-to="12">0</strong><span>tools and frameworks used</span></div>
+    <div><strong class="count" data-to="4">0</strong><span>languages spoken</span></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Explore this site</h2>
+  <div class="grid3">
+    <a class="tile" href="resume.html"><h3>Resume</h3><p>Education, skills, achievements and project highlights.</p></a>
+    <a class="tile" href="biodata.html"><h3>Bio-data</h3><p>Personal details in a print-ready format.</p></a>
+    <a class="tile" href="projects.html"><h3>Projects</h3><p>Filter my work by AI/ML or web development.</p></a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <p>&copy; <span id="year">2026</span> Bhoomika Karthamada. Built with HTML, CSS, JavaScript and jQuery.</p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

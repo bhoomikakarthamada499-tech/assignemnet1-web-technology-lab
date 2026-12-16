@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Bhoomika Karthamada</title>
+<meta name="description" content="Resume and bio-data of Bhoomika Karthamada, Computer Science undergraduate and full-stack / AI developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="contact">
+<header class="site-header">
+  <a class="brand" href="index.html">Bhoomika K.</a>
+  <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+  <nav><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html" class=active aria-current=page>Contact</a></li></ul></nav>
+  <button class="theme-toggle" aria-label="Switch light or dark theme">Dark</button>
+</header>
+<main>
+
+<section class="wrap narrow">
+  <div class="page-head"><h1>Contact</h1></div>
+  <div class="two-col">
+    <article class="block">
+      <h2>Get in touch</h2>
+      <ul class="contact-list">
+        <li><strong>Email</strong><a href="mailto:bhoomikakarthamada499@gmail.com">bhoomikakarthamada499@gmail.com</a></li>
+        <li><strong>Phone</strong><a href="tel:+918867755633">+91 88677 55633</a></li>
+        <li><strong>Location</strong>Hassan, Karnataka</li>
+        <li><strong>GitHub</strong><a href="https://github.com/bhoomikakarthamada499-tech" target="_blank" rel="noopener">Open profile</a></li>
+      </ul>
+    </article>
+    <article class="block">
+      <h2>Send a message</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name">
+        <span class="err" id="e-name"></span>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <span class="err" id="e-email"></span>
+        <label for="msg">Message</label>
+        <textarea id="msg" name="msg" rows="5"></textarea>
+        <span class="err" id="e-msg"></span>
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="formOk" class="ok" hidden>Thanks! Your email app should open with the message ready to send.</p>
+      </form>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <p>&copy; <span id="year">2026</span> Bhoomika Karthamada. Built with HTML, CSS, JavaScript and jQuery.</p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
